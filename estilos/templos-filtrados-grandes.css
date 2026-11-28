@@ -1,0 +1,21 @@
+
+@media screen and (min-width: 700px) {
+
+
+    #menu {
+        display: none;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .navigation,
+    .navigation.open {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}

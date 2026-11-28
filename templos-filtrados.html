@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Álbum de fotografias de templos de A Igreja de Jesus Cristo dos Santos dos Últimos Dias">
+    <meta name="author" content="Getulio da Silva Carvalho Junior">
+    <title>Álbum de Templos | Filtros</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="estilos/templos-filtrados.css">
+<link rel="stylesheet" href="estilos/templos-filtrados-grandes.css">
+
+<script src="scripts/templos-dados.js" defer></script>
+<script src="scripts/templos-filtrados.js" defer></script>
+
+<link rel="icon" href="data:,">
+
+</head>
+<body>
+
+    <header>
+        <span class="titulo-site">Álbum do Templo</span>
+
+        <button id="menu" type="button"
+                aria-label="Abrir menu de navegação"
+                aria-expanded="false"
+                aria-controls="navigation">☰</button>
+
+        <nav>
+            <ul id="navigation" class="navigation">
+               
+            <li><a href="#" data-filtro="todos">Página Inicial</a></li>
+            <li><a href="#" data-filtro="antigos">Antigos</a></li>
+            <li><a href="#" data-filtro="novos">Novos</a></li>
+            <li><a href="#" data-filtro="grandes">Grandes</a></li>
+            <li><a href="#" data-filtro="pequenos">Pequenos</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <h1>Conheça os Templos pelo Mundo</h1>
+
+        <section class="galeria" aria-label="Galeria de templos">
+    
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="ano-atual"></span>
+            Getulio da Silva Carvalho Junior | Brasil
+        </p>
+        <p>Última modificação:
+            <span id="ultima-modificacao"></span>
+        </p>
+    </footer>
+</body>
+</html>
