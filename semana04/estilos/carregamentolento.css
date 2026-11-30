@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; text-align: center; background: #f3f5f7; color: #17324d; }
+main { max-width: 440px; margin: auto; padding: 1rem; background: #000; color: #fff; }
+main img { display: block; width: 100%; max-width: 400px; height: auto; aspect-ratio: 2 / 3; margin: 1rem auto; background: #000; }
+main img.carregada { animation: aparecer 1s ease-in; }
+@keyframes aparecer { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { main img.carregada { animation: none; } }
+footer { background: #17324d; color: white; padding: 1rem; }
