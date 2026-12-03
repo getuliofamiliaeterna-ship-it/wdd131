@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirmação de avaliação de produto e contador de avaliações concluídas neste navegador.">
+    <meta name="author" content="Getulio da Silva Carvalho Junior">
+    <title>Confirmação da Avaliação | WDD131</title>
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <link rel="icon" href="data:,">
+    <script src="scripts/avaliacao.js" defer></script>
+</head>
+<body>
+    <header><h1>Confirmação da Avaliação</h1></header>
+    <main>
+        <section class="confirmacao" aria-labelledby="titulo-confirmacao">
+            <h2 id="titulo-confirmacao">Avaliação de Produto</h2>
+            <p id="mensagem" role="status">Verificando o envio...</p>
+            <p class="contador">Avaliações concluídas neste navegador: <strong id="total-avaliacoes">0</strong></p>
+            <a class="botao" href="formulario.html">Voltar ao formulário</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="ano-atual"></span> Getulio da Silva Carvalho Junior | Brasil</p>
+        <p>Última modificação: <span id="ultima-modificacao"></span></p>
+    </footer>
+</body>
+</html>
