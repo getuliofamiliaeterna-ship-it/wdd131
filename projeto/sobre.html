@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sobre e participação | Templos do Brasil</title>
+
+    <meta name="description"
+        content="Conheça a proposta do projeto Templos do Brasil e participe compartilhando suas percepções.">
+
+    <meta name="author"
+        content="Getulio da Silva Carvalho Junior">
+
+    <link rel="stylesheet" href="estilos/site.css">
+
+    <script src="scripts/site.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="identidade">
+            <p class="nome-site">Templos do Brasil</p>
+            <p class="subtitulo">História, Fé e Crescimento</p>
+        </div>
+
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="templos.html">Templos</a>
+            <a href="sobre.html" aria-current="page">Sobre e participação</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- SOBRE O PROJETO -->
+
+        <section id="objetivo">
+
+            <h1>Sobre o projeto</h1>
+
+            <p>
+                O projeto Templos do Brasil — História,
+                Fé e Crescimento foi desenvolvido como
+                parte das atividades acadêmicas da
+                disciplina WDD131.
+            </p>
+
+            <p>
+                Sua proposta é reunir informações sobre
+                a história e o crescimento dos templos
+                brasileiros, proporcionando um ambiente
+                de conhecimento e participação.
+            </p>
+
+            <h2>Nossa finalidade</h2>
+
+            <p>
+                Valorizar a história dos templos no Brasil
+                e apresentar sua importância para as
+                famílias e comunidades de diferentes
+                regiões do país.
+            </p>
+
+        </section>
+
+        <!-- IMPORTÂNCIA DOS TEMPLOS -->
+
+        <section id="importancia">
+
+            <h2>A importância dos templos</h2>
+
+            <p>
+                Para os membros de A Igreja de Jesus Cristo
+                dos Santos dos Últimos Dias, os templos
+                são lugares sagrados de adoração,
+                aprendizado espiritual e realização
+                de convênios com Deus.
+            </p>
+
+            <p>
+                A construção de novos templos aproxima
+                as famílias desses lugares sagrados
+                e representa uma oportunidade de
+                fortalecimento espiritual.
+            </p>
+
+            <p>
+                Conheça mais sobre os templos na
+                <a href="https://www.churchofjesuschrist.org/temples?lang=por">
+                    página oficial da Igreja
+                </a>.
+            </p>
+
+            <a class="botao" href="templos.html">
+                Conheça os templos brasileiros
+            </a>
+
+        </section>
+
+        <!-- FORMULÁRIO DE PARTICIPAÇÃO -->
+
+        <section id="participacao">
+
+            <h2>Participe do projeto</h2>
+
+            <p>
+                Compartilhe suas percepções sobre a
+                importância dos templos no Brasil
+                ou registre sugestões para este projeto.
+            </p>
+
+            <form id="formulario-participacao" method="post">
+
+                <div class="campo">
+
+                    <label for="tema-participacao">
+                        Tema da participação *
+                    </label>
+
+                    <select id="tema-participacao"
+                        name="tema" required>
+
+                        <option value="">
+                            Selecione uma opção
+                        </option>
+
+                        <option value="historia">
+                            História dos templos
+                        </option>
+
+                        <option value="fe">
+                            Fé e experiências
+                        </option>
+
+                        <option value="familia">
+                            Importância para as famílias
+                        </option>
+
+                        <option value="crescimento">
+                            Crescimento dos templos
+                        </option>
+
+                        <option value="sugestao">
+                            Sugestão para o site
+                        </option>
+
+                        <option value="outro">
+                            Outro assunto
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="mensagem-participacao">
+                        Sua mensagem *
+                    </label>
+
+                    <textarea id="mensagem-participacao"
+                        name="mensagem"
+                        rows="6"
+                        maxlength="500"
+                        placeholder="Escreva sua mensagem..."
+                        required></textarea>
+
+                    <small>Limite de 500 caracteres.</small>
+
+                </div>
+
+                <p class="aviso-privacidade">
+                    Sua participação será armazenada
+                    somente neste navegador.
+                    Não inclua informações pessoais
+                    ou confidenciais.
+                </p>
+
+                <button type="submit"
+                    class="botao"
+                    id="enviar-participacao"
+                    disabled>
+                    Registrar participação
+                </button>
+
+            </form>
+
+            <p id="retorno-participacao" role="status"></p>
+
+            <noscript>
+                <p>
+                    Ative o JavaScript para utilizar
+                    o formulário de participação.
+                </p>
+            </noscript>
+
+        </section>
+
+        <!-- RELATOS INDIVIDUAIS -->
+
+        <section id="relatos-individuais">
+
+            <h2>Histórias de fé e experiências</h2>
+
+            <p>
+                Deseja compartilhar uma experiência
+                relacionada a um templo específico?
+                Acesse nosso catálogo e encontre
+                o espaço de participação
+                correspondente ao templo.
+            </p>
+
+            <a class="botao" href="templos.html">
+                Encontre seu templo
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; <span id="ano-atual">2026</span>
+            | Getulio da Silva Carvalho Junior
+        </p>
+
+        <p>WDD131 — Dynamic Web Fundamentals</p>
+
+        <p>
+            Projeto acadêmico independente.
+            Este não é um site oficial da Igreja.
+        </p>
+
+        <a href="referencias.html">Referências e créditos</a>
+
+    </footer>
+
+</body>
+
+</html>

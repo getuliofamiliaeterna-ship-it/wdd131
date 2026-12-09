@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo de templos | Templos do Brasil</title>
+
+    <meta name="description"
+        content="Conheça os templos dedicados, em construção e anunciados no Brasil.">
+
+    <meta name="author"
+        content="Getulio da Silva Carvalho Junior">
+
+    <link rel="stylesheet" href="estilos/site.css">
+
+    <script src="scripts/templos-dados.js" defer></script>
+    <script src="scripts/site.js" defer></script>
+    <script src="scripts/templos.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="identidade">
+            <p class="nome-site">Templos do Brasil</p>
+            <p class="subtitulo">História, Fé e Crescimento</p>
+        </div>
+
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="templos.html" aria-current="page">Templos</a>
+            <a href="sobre.html">Sobre e participação</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- APRESENTAÇÃO DO CATÁLOGO -->
+
+        <section id="apresentacao-catalogo">
+
+            <h1>Conheça os templos do Brasil</h1>
+
+            <p>
+                Explore os templos brasileiros, conheça sua
+                história, localização e situação atual.
+            </p>
+
+            <p>
+                Utilize as ferramentas de pesquisa e os filtros
+                para encontrar templos de diferentes regiões
+                do país.
+            </p>
+
+        </section>
+
+        <!-- PESQUISA, FILTROS E ORDENAÇÃO -->
+
+        <section id="ferramentas-catalogo">
+
+            <h2>Encontre um templo</h2>
+
+            <div class="controles-catalogo">
+
+                <div class="campo">
+
+                    <label for="pesquisa">
+                        Pesquisar templo
+                    </label>
+
+                    <input type="search"
+                        id="pesquisa"
+                        name="pesquisa"
+                        placeholder="Nome, cidade, estado ou região">
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="filtro-situacao">
+                        Situação do templo
+                    </label>
+
+                    <select id="filtro-situacao"
+                        name="filtro-situacao">
+
+                        <option value="todos">
+                            Todos os templos
+                        </option>
+
+                        <option value="dedicado">
+                            Dedicados
+                        </option>
+
+                        <option value="em-construcao">
+                            Em construção
+                        </option>
+
+                        <option value="anunciado">
+                            Anunciados
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="ordenacao">
+                        Ordem cronológica por categoria
+                    </label>
+
+                    <select id="ordenacao" name="ordenacao">
+
+                        <option value="antigos">
+                            Mais antigos primeiro
+                        </option>
+
+                        <option value="recentes">
+                            Mais recentes primeiro
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CATÁLOGO DINÂMICO -->
+
+        <section id="secao-catalogo">
+
+            <h2>Templos brasileiros</h2>
+
+            <p id="resumo-templos" role="status"></p>
+
+            <div id="catalogo-templos">
+                <!-- Os cartões serão gerados pelo JavaScript. -->
+            </div>
+
+            <noscript>
+                <p>
+                    Ative o JavaScript no navegador
+                    para visualizar o catálogo interativo.
+                </p>
+            </noscript>
+
+        </section>
+
+        <!-- ORIENTAÇÕES SOBRE OS RELATOS -->
+
+        <section id="orientacoes-relatos">
+
+            <h2>Histórias de fé e experiências</h2>
+
+            <p>
+                Cada templo possui uma história e uma
+                importância especial para as famílias
+                e comunidades de sua região.
+            </p>
+
+            <p>
+                Registre suas experiências e percepções
+                no espaço de participação de cada templo.
+            </p>
+
+            <p>
+                Os relatos ficam armazenados apenas
+                neste navegador e não são publicados
+                para outros visitantes.
+            </p>
+
+            <p>
+                Evite inserir informações pessoais
+                ou confidenciais nos relatos.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; <span id="ano-atual">2026</span>
+            | Getulio da Silva Carvalho Junior
+        </p>
+
+        <p>WDD131 — Dynamic Web Fundamentals</p>
+
+        <p>
+            Projeto acadêmico independente.
+            Este não é um site oficial da Igreja.
+        </p>
+
+        <a href="referencias.html">Referências e créditos</a>
+
+    </footer>
+
+</body>
+
+</html>

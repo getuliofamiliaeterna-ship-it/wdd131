@@ -1,0 +1,619 @@
+/* ==========================================
+   IDENTIDADE VISUAL
+   ========================================== */
+
+:root {
+    --azul: #17324D;
+    --marfim: #F8F6F0;
+    --dourado: #A67C45;
+    --branco: #FFFFFF;
+    --texto: #263746;
+    --borda: #D9D5CC;
+
+    --fonte-titulos: Georgia, serif;
+    --fonte-textos: Arial, sans-serif;
+    --largura-maxima: 1200px;
+}
+
+/* ==========================================
+   ESTILOS GERAIS
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--marfim);
+    color: var(--texto);
+    font-family: var(--fonte-textos);
+    font-size: 1rem;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--azul);
+    font-family: var(--fonte-titulos);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-top: 0;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+a {
+    color: var(--azul);
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+:focus-visible {
+    outline: 3px solid var(--azul);
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   CABEÇALHO E NAVEGAÇÃO
+   ========================================== */
+
+body > header {
+    background-color: var(--azul);
+    color: var(--branco);
+    text-align: center;
+    border-bottom: 4px solid var(--dourado);
+}
+
+.identidade {
+    padding: 2rem 1rem 1.5rem;
+}
+
+.nome-site {
+    font-family: var(--fonte-titulos);
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.subtitulo {
+    color: var(--marfim);
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    margin: 0.5rem 0 0;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    padding: 0.5rem 1rem 1rem;
+    gap: 0.5rem;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    padding: 0.65rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: var(--marfim);
+    color: var(--azul);
+}
+
+header :focus-visible,
+footer :focus-visible {
+    outline-color: var(--branco);
+}
+
+/* ==========================================
+   CONTEÚDO PRINCIPAL
+   ========================================== */
+
+main {
+    width: 100%;
+    max-width: var(--largura-maxima);
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+    flex: 1;
+    min-width: 0;
+}
+
+main > section {
+    background-color: var(--branco);
+    padding: clamp(1.25rem, 3vw, 2.5rem);
+    margin-bottom: 1.5rem;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+}
+
+main > section > h2 {
+    padding-bottom: 0.65rem;
+    border-bottom: 2px solid var(--dourado);
+}
+
+#apresentacao,
+#apresentacao-catalogo,
+#apresentacao-referencias {
+    text-align: center;
+}
+
+/* ==========================================
+   IMAGEM PRINCIPAL
+   ========================================== */
+
+.imagem-destaque {
+    max-width: 800px;
+    margin: 1.5rem auto;
+}
+
+.imagem-destaque img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    margin-top: 0.75rem;
+    text-align: center;
+}
+
+/* ==========================================
+   BOTÕES E LINKS DE DESTAQUE
+   ========================================== */
+
+.botao {
+    display: inline-block;
+    background-color: var(--azul);
+    color: var(--branco);
+    padding: 0.8rem 1.4rem;
+    margin: 0.5rem 0.25rem;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.botao:hover:not(:disabled) {
+    background-color: var(--marfim);
+    color: var(--azul);
+    border-color: var(--azul);
+}
+
+button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* ==========================================
+   ESTATÍSTICAS
+   ========================================== */
+
+.estatisticas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.estatistica {
+    background-color: var(--azul);
+    color: var(--branco);
+    text-align: center;
+    padding: 1.5rem 0.75rem;
+    border-radius: 8px;
+    border-top: 4px solid var(--dourado);
+}
+
+.estatistica span {
+    display: block;
+    font-family: var(--fonte-titulos);
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.estatistica p {
+    margin: 0;
+}
+
+.atualizacao {
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* ==========================================
+   LINHA DO TEMPO
+   ========================================== */
+
+.linha-tempo {
+    list-style: none;
+    border-left: 3px solid var(--dourado);
+    padding: 0 0 0 1.5rem;
+    margin: 2rem 0 2rem 0.5rem;
+}
+
+.linha-tempo li {
+    position: relative;
+    padding-bottom: 1.5rem;
+}
+
+.linha-tempo li::before {
+    content: "";
+    position: absolute;
+    left: -2rem;
+    top: 0.4rem;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: var(--azul);
+    border: 2px solid var(--dourado);
+}
+
+.linha-tempo h3,
+.linha-tempo p {
+    margin: 0 0 0.5rem;
+}
+
+/* ==========================================
+   PESQUISA E FILTROS
+   ========================================== */
+
+.controles-catalogo {
+    display: grid;
+    gap: 1rem;
+}
+
+#resumo-templos {
+    font-weight: bold;
+    color: var(--azul);
+}
+
+/* ==========================================
+   FORMULÁRIOS
+   ========================================== */
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-width: 0;
+    margin-bottom: 1rem;
+}
+
+label {
+    color: var(--azul);
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 0.8rem;
+    background-color: var(--branco);
+    color: var(--texto);
+    border: 1px solid #7B8791;
+    border-radius: 5px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+#formulario-participacao {
+    max-width: 750px;
+    margin: 1.5rem auto;
+    padding: 1.25rem;
+    background-color: var(--marfim);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+}
+
+.aviso-privacidade {
+    padding: 1rem;
+    background-color: var(--branco);
+    border-left: 4px solid var(--dourado);
+    font-size: 0.9rem;
+}
+
+#retorno-participacao {
+    font-weight: bold;
+    color: var(--azul);
+}
+
+/* ==========================================
+   REFERÊNCIAS
+   ========================================== */
+
+.lista-referencias {
+    padding-left: 1.5rem;
+}
+
+.lista-referencias li {
+    margin-bottom: 1rem;
+}
+
+/* ==========================================
+   RODAPÉ
+   ========================================== */
+
+body > footer {
+    background-color: var(--azul);
+    color: var(--branco);
+    text-align: center;
+    padding: 2rem 1rem;
+    border-top: 4px solid var(--dourado);
+}
+
+footer p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+}
+
+footer a {
+    display: inline-block;
+    color: var(--marfim);
+    margin-top: 0.75rem;
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+   ========================================== */
+
+@media screen and (min-width: 600px) {
+
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    .controles-catalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 900px) {
+
+    .estatisticas {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .controles-catalogo {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+/* ==========================================
+   CATÁLOGO DINÂMICO DOS TEMPLOS
+   ========================================== */
+
+.grupo-templos {
+    margin: 2rem 0;
+}
+
+.grupo-templos > h3 {
+    background-color: var(--azul);
+    color: var(--branco);
+    padding: 1rem;
+    border-left: 5px solid var(--dourado);
+    border-radius: 5px;
+    font-size: 1.4rem;
+}
+
+.grade-templos {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.cartao-templo {
+    background-color: var(--marfim);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 1rem;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.cartao-templo h4 {
+    font-family: var(--fonte-titulos);
+    color: var(--azul);
+    text-align: center;
+    font-size: 1.3rem;
+    line-height: 1.4;
+    margin: 0 0 1rem;
+}
+
+.cartao-templo figure {
+    margin: 0 0 1rem;
+}
+
+.cartao-templo img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: var(--branco);
+    border-radius: 6px;
+}
+
+.cartao-templo p {
+    font-size: 0.95rem;
+    margin: 0.4rem 0;
+}
+
+.cartao-templo > a {
+    display: block;
+    padding-top: 1rem;
+    margin-top: auto;
+    font-weight: bold;
+}
+
+.cartao-templo .sem-imagem {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4 / 3;
+    padding: 1.25rem;
+    background-color: #E8E5DD;
+    border-radius: 6px;
+    color: var(--azul);
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* RESPONSIVIDADE DO CATÁLOGO */
+
+@media screen and (min-width: 600px) {
+
+    .grade-templos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 1000px) {
+
+    .grade-templos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* ==========================================
+   HISTÓRIAS DE FÉ E EXPERIÊNCIAS
+   ========================================== */
+
+.area-relatos {
+    margin-top: 1.25rem;
+    border-top: 2px solid var(--dourado);
+    padding-top: 1rem;
+}
+
+.area-relatos summary {
+    background-color: var(--azul);
+    color: var(--branco);
+    padding: 0.8rem;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.area-relatos summary:hover {
+    background-color: #254866;
+}
+
+.area-relatos summary:focus-visible {
+    outline-color: var(--azul);
+}
+
+.area-relatos[open] summary {
+    margin-bottom: 1rem;
+}
+
+.area-relatos form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.area-relatos .botao {
+    margin: 0.5rem 0;
+    width: 100%;
+}
+
+.area-relatos h5 {
+    color: var(--azul);
+    font-family: var(--fonte-titulos);
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+}
+
+.retorno-relatos {
+    font-weight: bold;
+    color: var(--azul);
+}
+
+.lista-relatos {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-relatos li {
+    background-color: var(--branco);
+    border-left: 3px solid var(--dourado);
+    padding: 0.85rem;
+    margin-bottom: 0.75rem;
+    border-radius: 5px;
+    overflow-wrap: anywhere;
+}
+
+.lista-relatos strong {
+    color: var(--azul);
+}
+
+.lista-relatos small {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.lista-relatos p {
+    white-space: pre-wrap;
+}
+
+.lista-relatos button {
+    font-size: 0.85rem;
+}
+
+/* ALINHAMENTO DOS TÍTULOS DOS CARTÕES */
+
+@media screen and (min-width: 1000px) {
+
+    .cartao-templo h4 {
+        min-height: 3.7rem;
+    }
+}
+/* AJUSTE DE CONTRASTE DOS RELATOS */
+
+.area-relatos h5,
+.area-relatos small {
+    color: var(--azul);
+    background-color: var(--marfim);
+}
+
+.lista-relatos small {
+    background-color: var(--branco);
+}
